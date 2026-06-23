@@ -1,0 +1,1 @@
+python main.py --smtp-file output.txt --email adminuser@gmail.com
